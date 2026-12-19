@@ -26,10 +26,7 @@ configure([project(':bet'), project(':student'), project(':generator')]) {
         implementation platform('org.springframework.boot:spring-boot-dependencies:4.0.8')
         implementation project(':common')
         implementation 'org.springframework.boot:spring-boot-starter-restclient'
-        testImplementation 'org.springframework.boot:spring-boot-starter-test'
-        testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
     }
-    test { useJUnitPlatform() }
     jar { enabled = false }
 }
 

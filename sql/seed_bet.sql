@@ -3,11 +3,12 @@ BEGIN;
 SET LOCAL search_path = bet, pg_catalog;
 SET LOCAL TIME ZONE 'Europe/Moscow';
 
+-- Только для локальной демонстрации. Пароль каждого аккаунта равен логину с суффиксом -2026.
 WITH accounts AS (
     INSERT INTO account(login, password_hash, student_ref, role)
-    VALUES ('demo-admin', repeat('x', 60), NULL, 'ADMIN'),
-           ('demo-a', repeat('x', 60), 1, 'STUDENT'),
-           ('demo-b', repeat('x', 60), 2, 'STUDENT')
+    VALUES ('demo-admin', '$2a$10$Kew3WD1LG3NDiRaBzcbMrekHPYZwx1/B.Dasi7rxQW1sqzXWI.2Se', NULL, 'ADMIN'),
+           ('demo-a', '$2a$10$3zkgM/B0xITec5yftj3oZ.WQT6iFzkSBOoI8JOGQ7oiNuu9VDsLQi', 1, 'STUDENT'),
+           ('demo-b', '$2a$10$XuRaFB4o35VdsEeJun6oOuKfo5MoLL/h5VCadbWmwqjPJOMgfbW2e', 2, 'STUDENT')
     RETURNING id, role
 )
 INSERT INTO point_operation(account_id, kind, amount)
