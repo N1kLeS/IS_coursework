@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Diagram>
+  <ID>JAVA</ID>
+  <OriginalElement>ru.itmo.bet.controller.ForecastController</OriginalElement>
+  <nodes>
+    <node x="15" y="0">ru.itmo.bet.controller.ForecastController</node>
+    <node x="412.5" y="11.5">ru.itmo.bet.service.OddsCalculator</node>
+    <node x="305" y="250">ru.itmo.bet.service.ForecastService</node>
+    <node x="0" y="505">ru.itmo.bet.service.FactProcessor</node>
+    <node x="810" y="505">ru.itmo.bet.scheduler.EventScheduler</node>
+    <node x="305" y="690">ru.itmo.bet.repository.ForecastRepository</node>
+  </nodes>
+  <notes />
+  <edges>
+    <edge source="ru.itmo.bet.controller.ForecastController" target="ru.itmo.bet.service.ForecastService" sourceX="111.25" sourceY="85" targetX="-225" targetY="-142.5"></edge>
+    <edge source="ru.itmo.bet.service.ForecastService" target="ru.itmo.bet.service.OddsCalculator" sourceX="65" sourceY="-142.5" targetX="-55" targetY="49"></edge>
+    <edge source="ru.itmo.bet.service.ForecastService" target="ru.itmo.bet.repository.ForecastRepository" sourceX="-25" sourceY="142.5" targetX="-0.5" targetY="-164"></edge>
+    <edge source="ru.itmo.bet.service.FactProcessor" target="ru.itmo.bet.service.ForecastService" sourceX="-47.5" sourceY="-62" targetX="-235" targetY="-59"><point x="80" y="333.5" /></edge>
+    <edge source="ru.itmo.bet.service.FactProcessor" target="ru.itmo.bet.repository.ForecastRepository" sourceX="-47.5" sourceY="62" targetX="-210.5" targetY="-51.5"><point x="80" y="802.5" /></edge>
+    <edge source="ru.itmo.bet.scheduler.EventScheduler" target="ru.itmo.bet.service.ForecastService" sourceX="-28" sourceY="-62" targetX="235" targetY="-59"><point x="887" y="333.5" /></edge>
+  </edges>
+  <settings layout="Hierarchic Group" zoom="0.76" showDependencies="true" x="510" y="509" />
+  <SelectedNodes />
+  <Categories>
+    <Category>Fields</Category>
+    <Category>Methods</Category>
+  </Categories>
+  <SCOPE>All</SCOPE>
+  <VISIBILITY>private</VISIBILITY>
+</Diagram>

@@ -1,1 +1,2 @@
-# IS_coursework
+# ITMO Bet
+

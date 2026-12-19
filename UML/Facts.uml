@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Diagram>
+  <ID>JAVA</ID>
+  <OriginalElement>ru.itmo.generator.GeneratorApplication</OriginalElement>
+  <nodes>
+    <node x="0" y="0">ru.itmo.generator.GeneratorApplication</node>
+    <node x="55" y="200">ru.itmo.student.controller.FactController</node>
+    <node x="0" y="385">ru.itmo.student.service.FactService</node>
+    <node x="0" y="665">ru.itmo.student.kafka.FactPublisher</node>
+    <node x="570" y="127.5">ru.itmo.common.Fact</node>
+    <node x="560" y="520">ru.itmo.bet.kafka.FactConsumer</node>
+    <node x="550" y="735">ru.itmo.bet.service.FactProcessor</node>
+    <node x="530" y="950">ru.itmo.student.repository.FactRepository</node>
+  </nodes>
+  <notes />
+  <edges>
+    <edge source="ru.itmo.generator.GeneratorApplication" target="ru.itmo.common.Fact" sourceX="185" sourceY="-2" targetX="-16.75" targetY="-153"><point x="745" y="60" /></edge>
+    <edge source="ru.itmo.student.controller.FactController" target="ru.itmo.student.service.FactService" sourceX="-5.5" sourceY="49.5" targetX="-25" targetY="-73.5"></edge>
+    <edge source="ru.itmo.student.controller.FactController" target="ru.itmo.common.Fact" sourceX="110.5" sourceY="-4" targetX="-191.75" targetY="-35"></edge>
+    <edge source="ru.itmo.student.service.FactService" target="ru.itmo.common.Fact" sourceX="185" sourceY="-34" targetX="-191.75" targetY="74.5"><point x="410" y="424.5" /><point x="410" y="355" /></edge>
+    <edge source="ru.itmo.student.kafka.FactPublisher" target="ru.itmo.student.service.FactService" sourceX="-80" sourceY="-73.5" targetX="-80" targetY="73.5"></edge>
+    <edge source="ru.itmo.student.service.FactService" target="ru.itmo.student.repository.FactRepository" sourceX="185" sourceY="26.5" targetX="-185" targetY="-34"><point x="447.5" y="485" /><point x="447.5" y="1012.5" /></edge>
+    <edge source="ru.itmo.bet.kafka.FactConsumer" target="ru.itmo.common.Fact" sourceX="-2.25" sourceY="-73.5" targetX="4.75" targetY="153"></edge>
+    <edge source="ru.itmo.bet.kafka.FactConsumer" target="ru.itmo.bet.service.FactProcessor" sourceX="-2.25" sourceY="73.5" targetX="-4.5" targetY="-68"></edge>
+    <edge source="ru.itmo.bet.service.FactProcessor" target="ru.itmo.common.Fact" sourceX="-174" sourceY="-68" targetX="-124.25" targetY="153"><point x="597" y="687.5" /><point x="505" y="687.5" /><point x="505" y="467.5" /><point x="637.5" y="467.5" /></edge>
+    <edge source="ru.itmo.student.repository.FactRepository" target="ru.itmo.common.Fact" sourceX="185" sourceY="-33.5" targetX="191.75" targetY="17"><point x="1045" y="1013" /><point x="1045" y="297.5" /></edge>
+  </edges>
+  <settings layout="Hierarchic Group" zoom="0.68" showDependencies="true" x="530" y="571.5" />
+  <SelectedNodes />
+  <Categories>
+    <Category>Fields</Category>
+    <Category>Methods</Category>
+  </Categories>
+  <SCOPE>All</SCOPE>
+  <VISIBILITY>private</VISIBILITY>
+</Diagram>

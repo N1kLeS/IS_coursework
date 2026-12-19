@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Diagram>
+  <ID>JAVA</ID>
+  <OriginalElement>ru.itmo.bet.controller.AuthController</OriginalElement>
+  <nodes>
+    <node x="0" y="0">ru.itmo.bet.controller.AuthController</node>
+    <node x="0" y="275">ru.itmo.bet.service.RegistrationService</node>
+    <node x="0" y="555">ru.itmo.bet.repository.RegistrationRepository</node>
+    <node x="0" y="840">ru.itmo.bet.config.SecurityConfig</node>
+    <node x="715" y="0">ru.itmo.bet.controller.BetQueryController</node>
+    <node x="650" y="373">ru.itmo.bet.service.BetQueryService</node>
+    <node x="650" y="785">ru.itmo.bet.repository.BetQueryRepository</node>
+    <node x="250" y="1105">ru.itmo.bet.repository.AccountRepository</node>
+    <node x="695" y="1090">ru.itmo.bet.entity.Account</node>
+  </nodes>
+  <notes />
+  <edges>
+    <edge source="ru.itmo.bet.controller.AuthController" target="ru.itmo.bet.service.RegistrationService" sourceX="-29" sourceY="84" targetX="-15" targetY="-85"></edge>
+    <edge source="ru.itmo.bet.service.RegistrationService" target="ru.itmo.bet.repository.RegistrationRepository" sourceX="-15" sourceY="85" targetX="-15" targetY="-50.5"></edge>
+    <edge source="ru.itmo.bet.controller.BetQueryController" target="ru.itmo.bet.service.BetQueryService" sourceX="-3" sourceY="141.5" targetX="-3.75" targetY="-154"></edge>
+    <edge source="ru.itmo.bet.service.BetQueryService" target="ru.itmo.bet.repository.BetQueryRepository" sourceX="-13.75" sourceY="154" targetX="-13.75" targetY="-142.5"></edge>
+    <edge source="ru.itmo.bet.service.BetQueryService" target="ru.itmo.bet.repository.AccountRepository" sourceX="-233.75" sourceY="33.5" targetX="80" targetY="-31"><point x="475" y="560.5" /><point x="475" y="745" /><point x="600" y="745" /><point x="600" y="1035" /><point x="475" y="1035" /></edge>
+    <edge source="ru.itmo.bet.repository.AccountRepository" target="ru.itmo.bet.entity.Account" sourceX="145" sourceY="-3.5" targetX="-105" targetY="-110.5"></edge>
+    <edge source="ru.itmo.bet.config.SecurityConfig" target="ru.itmo.bet.repository.AccountRepository" sourceX="-8" sourceY="60.5" targetX="-117.5" targetY="-31"></edge>
+  </edges>
+  <settings layout="Hierarchic Group" zoom="0.56" showDependencies="true" x="558.75" y="698" />
+  <SelectedNodes />
+  <Categories>
+    <Category>Fields</Category>
+    <Category>Methods</Category>
+  </Categories>
+  <SCOPE>All</SCOPE>
+  <VISIBILITY>private</VISIBILITY>
+</Diagram>

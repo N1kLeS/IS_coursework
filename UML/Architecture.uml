@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Diagram>
+  <ID>JAVA</ID>
+  <OriginalElement>ru.itmo.generator.GeneratorApplication</OriginalElement>
+  <nodes>
+    <node x="48.25" y="0">ru.itmo.student.controller.FactController</node>
+    <node x="15" y="104">ru.itmo.student.service.FactService</node>
+    <node x="40" y="208">ru.itmo.student.repository.FactRepository</node>
+    <node x="50.75" y="312">ru.itmo.student.kafka.FactPublisher</node>
+    <node x="15" y="416">ru.itmo.student.controller.CatalogController</node>
+    <node x="15" y="520">ru.itmo.student.service.CatalogService</node>
+    <node x="15" y="624">ru.itmo.student.repository.AcademicRepository</node>
+    <node x="15" y="728">ru.itmo.student.service.SnapshotService</node>
+    <node x="15" y="832">ru.itmo.student.controller.SnapshotController</node>
+    <node x="343.75" y="0">ru.itmo.generator.GeneratorApplication</node>
+    <node x="358.75" y="208">ru.itmo.common.Fact</node>
+    <node x="350.75" y="624">ru.itmo.common.Snapshot</node>
+    <node x="688.75" y="0">ru.itmo.bet.kafka.FactConsumer</node>
+    <node x="692.25" y="104">ru.itmo.bet.service.FactProcessor</node>
+    <node x="660" y="208">ru.itmo.bet.repository.ForecastRepository</node>
+    <node x="660" y="312">ru.itmo.bet.service.ForecastService</node>
+    <node x="660" y="416">ru.itmo.bet.service.OddsCalculator</node>
+    <node x="660" y="624">ru.itmo.bet.controller.ForecastController</node>
+    <node x="660" y="728">ru.itmo.bet.service.BetQueryService</node>
+    <node x="667.5" y="832">ru.itmo.bet.repository.BetQueryRepository</node>
+    <node x="337.5" y="832">ru.itmo.bet.repository.AccountRepository</node>
+  </nodes>
+  <notes />
+  <edges>
+    <edge source="ru.itmo.student.controller.FactController" target="ru.itmo.student.service.FactService" sourceX="0" sourceY="13.5" targetX="0" targetY="-13.5"></edge>
+    <edge source="ru.itmo.student.service.FactService" target="ru.itmo.student.repository.FactRepository" sourceX="0" sourceY="13.5" targetX="0" targetY="-13.5"></edge>
+    <edge source="ru.itmo.student.controller.CatalogController" target="ru.itmo.student.service.CatalogService" sourceX="0" sourceY="13.5" targetX="0" targetY="-13.5"></edge>
+    <edge source="ru.itmo.student.service.CatalogService" target="ru.itmo.student.repository.AcademicRepository" sourceX="0" sourceY="13.5" targetX="0" targetY="-13.5"></edge>
+    <edge source="ru.itmo.student.controller.SnapshotController" target="ru.itmo.student.service.SnapshotService" sourceX="0" sourceY="-13.5" targetX="0" targetY="13.5"></edge>
+    <edge source="ru.itmo.student.service.SnapshotService" target="ru.itmo.student.repository.AcademicRepository" sourceX="0" sourceY="-13.5" targetX="0" targetY="13.5"></edge>
+    <edge source="ru.itmo.bet.kafka.FactConsumer" target="ru.itmo.bet.service.FactProcessor" sourceX="0" sourceY="13.5" targetX="0" targetY="-13.5"></edge>
+    <edge source="ru.itmo.bet.service.FactProcessor" target="ru.itmo.bet.repository.ForecastRepository" sourceX="0" sourceY="13.5" targetX="0" targetY="-13.5"></edge>
+    <edge source="ru.itmo.bet.service.ForecastService" target="ru.itmo.bet.repository.ForecastRepository" sourceX="0" sourceY="-13.5" targetX="0" targetY="13.5"></edge>
+    <edge source="ru.itmo.bet.controller.ForecastController" target="ru.itmo.bet.service.BetQueryService" sourceX="0" sourceY="13.5" targetX="0" targetY="-13.5"></edge>
+    <edge source="ru.itmo.bet.service.BetQueryService" target="ru.itmo.bet.repository.BetQueryRepository" sourceX="0" sourceY="13.5" targetX="0" targetY="-13.5"></edge>
+    <edge source="ru.itmo.student.kafka.FactPublisher" target="ru.itmo.student.service.FactService" sourceX="-76.75" sourceY="0" targetX="-112.5" targetY="0"><point x="0" y="325.5" /><point x="0" y="117.5" /></edge>
+    <edge source="ru.itmo.bet.service.ForecastService" target="ru.itmo.bet.service.OddsCalculator" sourceX="0" sourceY="13.5" targetX="0" targetY="-13.5"></edge>
+    <edge source="ru.itmo.student.repository.AcademicRepository" target="ru.itmo.common.Snapshot" sourceX="112.5" sourceY="0" targetX="-99.25" targetY="0"></edge>
+    <edge source="ru.itmo.student.repository.FactRepository" target="ru.itmo.common.Fact" sourceX="87.5" sourceY="0" targetX="-91.25" targetY="0"></edge>
+    <edge source="ru.itmo.bet.repository.ForecastRepository" target="ru.itmo.common.Fact" sourceX="-112.5" sourceY="0" targetX="91.25" targetY="0"></edge>
+    <edge source="ru.itmo.generator.GeneratorApplication" target="ru.itmo.common.Fact" sourceX="0" sourceY="13.5" targetX="0" targetY="-13.5"></edge>
+    <edge source="ru.itmo.student.controller.FactController" target="ru.itmo.common.Fact" sourceX="79.25" sourceY="0" targetX="-44.25" targetY="-13.5"><point x="295" y="13.5" /><point x="295" y="157.5" /><point x="405.75" y="157.5" /></edge>
+    <edge source="ru.itmo.student.service.FactService" target="ru.itmo.common.Fact" sourceX="112.5" sourceY="0" targetX="-77.25" targetY="-13.5"><point x="265" y="117.5" /><point x="265" y="190" /><point x="372.75" y="190" /></edge>
+    <edge source="ru.itmo.bet.kafka.FactConsumer" target="ru.itmo.common.Fact" sourceX="-83.75" sourceY="0" targetX="44.25" targetY="-13.5"><point x="605" y="13.5" /><point x="605" y="157.5" /><point x="494.25" y="157.5" /></edge>
+    <edge source="ru.itmo.bet.service.FactProcessor" target="ru.itmo.common.Fact" sourceX="-80.25" sourceY="0" targetX="77.25" targetY="-13.5"><point x="635" y="117.5" /><point x="635" y="190" /><point x="527.25" y="190" /></edge>
+    <edge source="ru.itmo.student.kafka.FactPublisher" target="ru.itmo.common.Fact" sourceX="76.75" sourceY="0" targetX="-70" targetY="13.5"><point x="380" y="325.5" /></edge>
+    <edge source="ru.itmo.student.service.SnapshotService" target="ru.itmo.common.Snapshot" sourceX="112.5" sourceY="0" targetX="-4" targetY="13.5"><point x="446" y="741.5" /></edge>
+    <edge source="ru.itmo.bet.service.ForecastService" target="ru.itmo.common.Snapshot" sourceX="-112.5" sourceY="0" targetX="-9" targetY="-13.5"><point x="441" y="325.5" /></edge>
+    <edge source="ru.itmo.bet.service.OddsCalculator" target="ru.itmo.common.Snapshot" sourceX="-112.5" sourceY="0" targetX="62.5" targetY="-13.5"><point x="512.5" y="429.5" /></edge>
+    <edge source="ru.itmo.bet.service.FactProcessor" target="ru.itmo.bet.service.ForecastService" sourceX="80.25" sourceY="0" targetX="112.5" targetY="0"><point x="920" y="117.5" /><point x="920" y="325.5" /></edge>
+    <edge source="ru.itmo.bet.controller.ForecastController" target="ru.itmo.bet.service.ForecastService" sourceX="82.5" sourceY="-13.5" targetX="82.5" targetY="13.5"><point x="855" y="565" /><point x="920" y="565" /><point x="920" y="377.5" /><point x="855" y="377.5" /></edge>
+    <edge source="ru.itmo.bet.service.BetQueryService" target="ru.itmo.bet.repository.AccountRepository" sourceX="-112.5" sourceY="0" targetX="0" targetY="-13.5"><point x="575" y="741.5" /><point x="575" y="790" /><point x="450" y="790" /></edge>
+  </edges>
+  <settings layout="Hierarchic Group" zoom="0.83" showDependencies="true" x="467.5" y="429.5" />
+  <SelectedNodes />
+  <Categories />
+  <SCOPE>All</SCOPE>
+  <VISIBILITY>private</VISIBILITY>
+</Diagram>

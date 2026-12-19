@@ -1,0 +1,2 @@
+DROP DATABASE IF EXISTS itmo_bet;
+DROP DATABASE IF EXISTS itmo_student;

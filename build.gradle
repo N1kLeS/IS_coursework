@@ -1,0 +1,54 @@
+plugins {
+    id 'org.springframework.boot' version '4.0.8' apply false
+}
+
+subprojects {
+    apply plugin: 'java'
+    repositories { mavenCentral() }
+    tasks.withType(JavaCompile).configureEach {
+        options.release = 17
+        options.compilerArgs += '-parameters'
+        options.encoding = 'UTF-8'
+    }
+}
+
+project(':common') {
+    dependencies {
+        compileOnly platform('org.springframework.boot:spring-boot-dependencies:4.0.8')
+        compileOnly 'org.postgresql:postgresql'
+        compileOnly 'org.springframework.boot:spring-boot-starter-webmvc'
+    }
+}
+
+configure([project(':bet'), project(':student'), project(':generator')]) {
+    apply plugin: 'org.springframework.boot'
+    dependencies {
+        implementation platform('org.springframework.boot:spring-boot-dependencies:4.0.8')
+        implementation project(':common')
+        implementation 'org.springframework.boot:spring-boot-starter-restclient'
+        testImplementation 'org.springframework.boot:spring-boot-starter-test'
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    }
+    test { useJUnitPlatform() }
+    jar { enabled = false }
+}
+
+configure([project(':student'), project(':bet')]) {
+    dependencies {
+        implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+        implementation 'org.springframework.boot:spring-boot-starter-security'
+        implementation 'org.springframework.boot:spring-boot-starter-validation'
+        implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+        implementation 'org.springframework.boot:spring-boot-starter-kafka'
+        implementation 'org.springframework.boot:spring-boot-starter-flyway'
+        runtimeOnly 'org.flywaydb:flyway-database-postgresql'
+        runtimeOnly 'org.postgresql:postgresql'
+    }
+    processResources {
+        from(rootProject.file("sql/${project.name}.sql")) {
+            into 'db/migration'
+            rename { "V1__${project.name}.sql" }
+            filter { line -> line in ['BEGIN;', 'COMMIT;'] ? null : line }
+        }
+    }
+}

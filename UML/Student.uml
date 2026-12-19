@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Diagram>
+  <ID>JAVA</ID>
+  <OriginalElement>ru.itmo.student.controller.CatalogController</OriginalElement>
+  <nodes>
+    <node x="0" y="0">ru.itmo.student.controller.CatalogController</node>
+    <node x="660" y="130">ru.itmo.student.controller.SnapshotController</node>
+    <node x="0" y="440">ru.itmo.student.service.CatalogService</node>
+    <node x="595" y="487.5">ru.itmo.student.service.SnapshotService</node>
+    <node x="0" y="1090">ru.itmo.student.repository.StudentDirectory</node>
+    <node x="59" y="1240">ru.itmo.student.entity.StudentEntry</node>
+    <node x="535" y="775">ru.itmo.student.repository.AcademicRepository</node>
+  </nodes>
+  <notes />
+  <edges>
+    <edge source="ru.itmo.student.controller.CatalogController" target="ru.itmo.student.service.CatalogService" sourceX="-60" sourceY="177" targetX="-60" targetY="-280.5"></edge>
+    <edge source="ru.itmo.student.service.CatalogService" target="ru.itmo.student.repository.AcademicRepository" sourceX="130" sourceY="280.5" targetX="-257.5" targetY="27.5"><point x="365" y="1060" /></edge>
+    <edge source="ru.itmo.student.service.CatalogService" target="ru.itmo.student.repository.StudentDirectory" sourceX="-100" sourceY="280.5" targetX="-25.5" targetY="-37.5"></edge>
+    <edge source="ru.itmo.student.repository.StudentDirectory" target="ru.itmo.student.entity.StudentEntry" sourceX="-0.5" sourceY="37.5" targetX="-24" targetY="-73.5"></edge>
+    <edge source="ru.itmo.student.controller.SnapshotController" target="ru.itmo.student.service.SnapshotService" sourceX="-4.25" sourceY="37.5" targetX="-1" targetY="-50.5"></edge>
+    <edge source="ru.itmo.student.service.SnapshotService" target="ru.itmo.student.repository.AcademicRepository" sourceX="-1" sourceY="50.5" targetX="-1" targetY="-257.5"></edge>
+  </edges>
+  <settings layout="Hierarchic Group" zoom="0.56" showDependencies="true" x="525" y="693.5" />
+  <SelectedNodes />
+  <Categories>
+    <Category>Fields</Category>
+    <Category>Methods</Category>
+  </Categories>
+  <SCOPE>All</SCOPE>
+  <VISIBILITY>private</VISIBILITY>
+</Diagram>
