@@ -1,6 +1,7 @@
 package ru.itmo.student.service;
 
 import java.time.Instant;
+import java.util.Optional;
 import java.util.UUID;
 import java.util.function.Consumer;
 import org.springframework.http.HttpStatus;
@@ -8,6 +9,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.server.ResponseStatusException;
 import ru.itmo.common.Fact;
+import ru.itmo.common.GenerationCandidate;
 import ru.itmo.student.repository.FactRepository;
 
 @Service
@@ -16,6 +18,10 @@ public class FactService {
 
     public FactService(FactRepository facts) {
         this.facts = facts;
+    }
+
+    public Optional<GenerationCandidate> candidate() {
+        return facts.candidate();
     }
 
     public Fact fact(UUID id) {

@@ -2,8 +2,10 @@ package ru.itmo.student.controller;
 
 import java.util.UUID;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import ru.itmo.common.Fact;
+import ru.itmo.common.GenerationCandidate;
 import ru.itmo.student.service.FactService;
 
 @RestController
@@ -12,6 +14,12 @@ public class FactController {
 
     public FactController(FactService facts) {
         this.facts = facts;
+    }
+
+    @GetMapping("/generator/candidate")
+    public ResponseEntity<GenerationCandidate> candidate() {
+        return facts.candidate().map(ResponseEntity::ok)
+            .orElseGet(() -> ResponseEntity.noContent().build());
     }
 
     @GetMapping("/facts/{id}")

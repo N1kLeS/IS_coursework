@@ -30,6 +30,7 @@ public class SecurityConfig {
             .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
             .authorizeHttpRequests(requests -> requests
                 .dispatcherTypeMatchers(jakarta.servlet.DispatcherType.ERROR).permitAll()
+                .requestMatchers(HttpMethod.GET, "/generator/candidate").hasRole("GENERATOR")
                 .requestMatchers(HttpMethod.POST, "/facts").hasRole("GENERATOR")
                 .anyRequest().hasRole("BACKEND"))
             .httpBasic(b -> b.authenticationEntryPoint((req, res, ex) -> {
